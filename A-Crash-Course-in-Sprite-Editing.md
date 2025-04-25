@@ -1,0 +1,5 @@
+Welcome, and thank you for your interest in editing sprites for Kohan: Ahriman's Gift! The process and tooling are both still in infancy, so pardon the clunkiness of the user interface and arcane nature of the documentation, and please submit any issues or suggestions through the GitHub issue tracker and I'll address them as time allows.
+
+Firstly, let's get some terminology and background knowledge out of the way.
+### What is a sprite?
+In the context of Kohan, a sprite refers not only to "traditional" game sprites like units, but to just about every graphical asset in the game. A sprite can be either animated or a still image, or even the terrain tiles and in-game fonts. These assets are all stored in a proprietary file format called TGR, which likely stands for "TimeGate Resource". The TGR file format is built on top of the [IFF](https://en.wikipedia.org/wiki/Interchange_File_Format) framework and at this point has been *mostly* reverse-engineered. Please see the readme and [tgr.bt](https://github.com/tim-de/tgrlib/blob/trunk/tgr.bt) for the details of the format.
