@@ -33,5 +33,5 @@ Note: all coordinates are measured in pixels from the top-left corner of the spr
 
 #### FRAM
 {{TODO}}
-
+for 0x011 runs, if the run_length is less than 24 its RLE single-color run with alpha, taking up a total of 2 bytes plus the size of the pixel. If run_length is greater than or equal to 24, then its a single black pixel with transparency related to run_length, taking up a total of 1 byte. A run_length of 24 yields a pixel the same color as the shadow pixels.
 
